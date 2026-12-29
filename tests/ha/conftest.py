@@ -4,16 +4,11 @@ import re
 
 import pytest
 from catalogue_helpers import mock_catalogue
-from pytest_homeassistant_custom_component.common import MockConfigEntry
+from pytest_homeassistant.common import MockConfigEntry
 
 from custom_components.master_gardener import plant_store
 from custom_components.master_gardener.const import DOMAIN
 from custom_components.master_gardener.engine import plantdb
-
-
-@pytest.fixture(autouse=True)
-def _enable_custom_integrations(enable_custom_integrations):
-    yield
 
 
 @pytest.fixture
