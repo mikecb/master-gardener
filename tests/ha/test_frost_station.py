@@ -3,7 +3,7 @@
 from catalogue_helpers import mock_catalogue
 from homeassistant.config_entries import SOURCE_USER
 from homeassistant.data_entry_flow import FlowResultType
-from pytest_homeassistant_custom_component.common import MockConfigEntry
+from pytest_homeassistant.common import MockConfigEntry
 
 from custom_components.master_gardener.const import DOMAIN
 from custom_components.master_gardener.engine import frost_normals as fn
